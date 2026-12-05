@@ -23,6 +23,18 @@ This project analyzes 800 cleaned sales records from 2025 to identify business t
 - Standardized region names using PROPER and TRIM.
 - Created calculated columns for Revenue, Total Cost, and Profit.
 
+## Methodology
+
+The analysis was performed using the following Excel formulas:
+
+| Metric | Formula | Purpose |
+|---|---|---|
+| Revenue | Quantity × Unit Price × (1 − Discount) | Calculates revenue after discount |
+| Total Cost | Quantity × Unit Cost | Calculates the total product cost |
+| Profit | Revenue − Total Cost | Calculates profit from sales |
+
+After calculating these values, PivotTables and PivotCharts were used to analyze regional performance, sales channels, sub-categories, and monthly revenue.
+
 ## Key Performance Indicators (KPIs)
 
 | Metric | Result |
